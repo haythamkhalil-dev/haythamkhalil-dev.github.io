@@ -9,9 +9,9 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <style>
-    :root { --bg: #f8fafc; --text: #0f172a; --muted: #475569; --accent: #0369a1; }
+    :root { --bg: #F2F2F2; --text: #141414; --muted: #525252; --accent: #6A35C9; --mark-h: #141414; }
     @media (prefers-color-scheme: dark) {
-      :root { --bg: #0f172a; --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8; }
+      :root { --bg: #141414; --text: #F2F2F2; --muted: #A3A3A3; --accent: #AE91E8; --mark-h: #FFFFFF; }
     }
     html, body { height: 100%; }
     body {
@@ -27,10 +27,14 @@
     h1 { margin: 0; font-size: 1.5rem; }
     p { color: var(--muted); }
     a { color: var(--accent); font-weight: 600; }
+    .mark { display: block; width: 56px; height: auto; margin: 0 auto 16px; }
+    .mark .h { fill: var(--mark-h); }
+    .mark .k { fill: var(--accent); }
   </style>
 </head>
 <body>
   <main>
+    <svg class="mark" viewBox="69.06 98.00 373.88 316.00" aria-hidden="true" focusable="false"><path class="k" d="M261.15 303.97L392.07 179.97A22.0 22.0 0 0 0 361.81 148.03L230.89 272.03A22.0 22.0 0 0 0 261.15 303.97ZM274.99 248.11L312.28 355.23A22.0 22.0 0 0 0 353.84 340.77L316.55 233.65A22.0 22.0 0 0 0 274.99 248.11Z"/><path class="h" d="M159.59 158.68L113.72 342.68A22.0 22.0 0 0 0 156.41 353.32L202.28 169.32A22.0 22.0 0 0 0 159.59 158.68ZM255.59 158.68L209.72 342.68A22.0 22.0 0 0 0 252.41 353.32L298.28 169.32A22.0 22.0 0 0 0 255.59 158.68ZM158.00 278.00L254.00 278.00A22.0 22.0 0 0 0 254.00 234.00L158.00 234.00A22.0 22.0 0 0 0 158.00 278.00Z"/></svg>
     <h1>Page not found</h1>
     <p>This page doesn't exist (yet).</p>
     <a href="/">Go to haythamkhalil.dev</a>
